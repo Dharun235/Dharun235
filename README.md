@@ -1,8 +1,8 @@
-![Dharunkumar Senthilkumar · Computer vision & perception for robotics](banner.png)
+![Dharunkumar Senthilkumar · Computer vision & robotics](banner.png)
 
-### Computer vision & perception for robotics
+### Computer vision & robotics
 
-MSc in Systems, Control and Mechatronics from Chalmers. I build perception for robots: segmentation and tracking (SAM 2, RAFT optical flow), pose and hand estimation, and ROS 2 stacks on real hardware. Open to computer vision and robotics roles from January 2027.
+MSc in Systems, Control and Mechatronics from Chalmers. I work on computer vision and robotics: segmentation and tracking (SAM 2, RAFT optical flow), pose and hand estimation, and ROS 2 stacks on real hardware. Open to computer vision and robotics roles in any application area from January 2027.
 
 **Headline projects**
 
