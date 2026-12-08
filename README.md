@@ -1,4 +1,4 @@
-![banner](banner.png)
+![Dharunkumar Senthilkumar · Computer vision & perception for robotics](banner.png)
 
 ### Computer vision & perception for robotics
 
